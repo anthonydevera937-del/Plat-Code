@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hundred Islands NP</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJwaFh0rZfQ/yG6/cIq/mQQAA69Tj8v0f0yN/z3p5oY2J6Q7bU0G7D2F2Z1Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <div id="wallpaper-container">
+        <div class="wallpaper-layer active" data-index="1" style="background-image: url('hp 1.jpg');"></div>
+        <div class="wallpaper-layer" data-index="2" style="background-image: url('hp 2.jpg');"></div>
+        <div class="wallpaper-layer" data-index="3" style="background-image: url('hp 3.jpg');"></div>
+        <div class="wallpaper-layer" data-index="4" style="background-image: url('hp 4.jpg');"></div>
+        <div class="wallpaper-layer" data-index="5" style="background-image: url('hp 5.jpg');"></div>
+        <div class="wallpaper-layer" data-index="6" style="background-image: url('hp 6.jpg');"></div>
+        <div class="wallpaper-layer" data-index="7" style="background-image: url('hp 7.jpg');"></div>
+    </div>
+    
+<header id="main-header">
+    <div class="container">
+        <div class="logo">
+            <a href="#hero-section"><span>🏝️ Hundred Islands NP</span></a>
+        </div>
+        
+        <button class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#about-section">About</a></li>
+                <li><a href="#facts-section">Facts</a></li>
+                <li><a href="#get-there-section">Getting There</a></li>
+                <li><a href="#activities-section">Activities</a></li>
+                <li><a href="#review-section">Review</a></li>
+                <li><a href="#contact-section" class="contact-btn">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+    <main class="hero-section content-section" id="hero-section" data-index="1">
+        <div class="container"> 
+            <div class="hero-content">
+                <h1><br>Hundred Islands<br>National Park</h1>
+                <p><br>Explore the stunning cluster of 124 islands scattered across<br>Lingayen Gulf, Pangasinan.</p>
+                <p>Your ultimate island adventure starts here.</p>
+                <a href="#activities-section" class="plan-link">Plan Your Trip Today</a>
+            </div>
+        </div>
+    </main>
+    
+    <section class="about-section content-section" id="about-section" data-index="2">
+        <div class="container">
+            <h2 class="section-title">About the Park</h2>
+            <div class="tabs-nav">
+                <button class="tab-button active" data-tab="description">Description</button>
+                <button class="tab-button" data-tab="reason">Reason to Go</button>
+                <button class="tab-button" data-tab="time">Best Time to Visit</button>
+            </div>
+            <div class="tab-content-container">
+                <div class="tab-content active" id="description">
+                    <h3 class="content-title">Description of the Park</h3>
+                    <p>The Hundred Islands National Park is a marine national park comprising 124 mushroom-shaped islands scattered across the vast Lingayen Gulf. Geologically, these islands are ancient coral reefs exposed by the receding sea, giving them their unique, bulbous formations. The park is the only one of its kind in the Philippines, covering an area of 1,844 hectares. The gateway is Lucap Wharf in Alaminos City.</p>
+                    <ul><li>Home to 124 islands at low tide (123 at high tide).</li><li>Islands are composed of coralline limestone.</li><li>The park is federally protected to preserve its marine ecosystem.</li></ul>
+                </div>
+                <div class="tab-content" id="reason">
+                    <h3 class="content-title">Reasons to Go</h3>
+                    <p>It's a perfect destination for island hopping, snorkeling, and diving. The islands offer varied experiences, from relaxing on white sand beaches to adventurous cliff jumping and kayaking.</p>
+                    <ul><li>Explore numerous accessible islands like Governor's Island and Quezon Island.</li><li>Enjoy clear waters ideal for swimming and marine life observation.</li><li>Experience a unique geological wonder unlike any other in the country.</li></ul>
+                </div>
+                <div class="tab-content" id="time">
+                    <h3 class="content-title">Best Time to Visit</h3>
+                    <p>The best time to visit the Hundred Islands National Park is during the dry season, which generally runs from November to May, offering sunny skies and calmer waters.</p>
+                    <ul><li>Peak Season: March to May (hottest months, expect crowds).</li><li>Shoulder Season (Recommended): November to February (cooler weather, fewer tourists).</li><li>Avoid the peak rainy season (July to September) for safety and better visibility.</li></ul>
+                </div>
+            </div> 
+        </div>
+    </section>
+    
+    <section class="facts-section content-section" id="facts-section" data-index="3">
+        <div class="container">
+            <h2 class="section-title">History & Facts</h2>
+            <div class="accordion-container">
+                <div class="accordion-item">
+                    <button class="accordion-header" data-accordion="item1">How many islands are there? <span class="arrow"></span></button>
+                    <div class="accordion-content" id="item1"><p>There are 124 islands at low tide, and 123 at high tide. Only four islands are developed for tourism: Governor's Island, Quezon Island, Children's Island, and Marcos Island.</p></div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" data-accordion="item2">What are the mandatory fees? <span class="arrow"></span></button>
+                    <div class="accordion-content" id="item2"><p>Mandatory fees typically include the Environmental Fee, Entrance Fee, and Boat Rental Fee. It is best to check the official Alaminos City Tourism website for the latest and most updated rates before your visit.</p></div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header" data-accordion="item3">What are the operating hours? <span class="arrow"></span></button>
+                    <div class="accordion-content" id="item3"><p>The park's official operating hours generally run from 7:00 AM to 5:00 PM for day tours. Boat rentals and registration usually start early in the morning at Lucap Wharf.</p></div>
+                </div>
+            </div> 
+        </div>
+    </section>
+    
+    <section class="get-there-section content-section" id="get-there-section" data-index="4">
+        <div class="container">
+            <h2 class="section-title">How To Get There (From UDD, Dagupan City)</h2>
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">1. 🚌</div>
+                    <h3 class="step-title">Travel to Alaminos City</h3>
+                    <p>The gateway is Lucap Wharf in Alaminos City, Pangasinan. If coming from UDD, Dagupan City, take a local bus (like Victory Liner) or a van straight to the Alaminos City Terminal. The travel time is approximately 1.5 to 2 hours.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2. 🚕</div>
+                    <h3 class="step-title">Terminal to Wharf</h3>
+                    <p>From the Alaminos City Terminal, take a tricycle to the Hundred Islands Port Area (Lucap Wharf). The tricycle ride should take about 10-15 minutes and cost around ₱ 50-100.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3. 🛥️</div>
+                    <h3 class="step-title">Register & Hire a Boat</h3>
+                    <p>Secure an official boat rental and pay the mandatory fees at the Tourism Office at Lucap Wharf. Boats leave early (7:00 AM) and are essential for island hopping.</p>
+                </div>
+            </div>
+            <div class="driving-route-link">
+                <a href="https://www.google.com/maps/dir/Universidad+de+Dagupan,+Arellano+Street,+Dagupan+City,+Pangasinan/Hundred+Islands+Port+Area,+Alaminos+City,+Pangasinan/@16.0949954,119.8304032,10z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x339167fd0100bfa3:0x392d5ed47cf7639e!2m2!1d120.3408393!2d16.0507123!1m5!1m1!1s0x3393dbf2c190a15b:0x337dff1e3cf191ed!2m2!1d120.0047009!2d16.1916637?entry=ttu&g_ep=EgoyMDI1MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank">View Driving Route on Google Maps ↗</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="activities-section content-section" id="activities-section" data-index="5">
+        <div class="container"> 
+            <h2 class="section-title">Activities & Standard Fees</h2>
+            <div class="activities-grid">
+                
+                <div class="activity-card" data-card-id="boat-service">
+                    <h3 class="activity-title">Island Hopping Boat (Service)</h3>
+                    <p class="activity-description">The basic package covering the most visited islands (Quezon, Governor's, Children's). Essential for exploration.</p>
+                    <div class="fee-info"><span class="price">₱ 1,600</span><span class="details">(Day trip, max 5 pax)</span></div>
+                    <div class="additional-details" id="details-boat-service"><p>Standard boat package is required for entry and transport between the main accessible islands. It covers fuel and the captain's services for an 8-hour day trip. Larger boats are available for groups over 5 pax (prices vary).</p></div>
+                    <div class="card-actions"><a href="#" class="details-link">Details Link</a><button class="details-button" data-target="details-boat-service">See Details </button></div>
+                </div>
+
+                <div class="activity-card" data-card-id="zipline">
+                    <h3 class="activity-title">Island-to-Island Zipline</h3>
+                    <p class="activity-description">Experience the thrill of crossing from Governor's Island to Virgin Island via a long zipline over the sea.</p>
+                    <div class="fee-info"><span class="price">₱ 250</span><span class="details">(Per person, one way ride)</span></div>
+                    <div class="additional-details" id="details-zipline"><p>This is an optional activity. Zipline fee may change based on season and operating hours.</p></div>
+                    <div class="card-actions"><a href="#" class="details-link">Details Link</a><button class="details-button" data-target="details-zipline">See Details </button></div>
+                </div>
+
+                <div class="activity-card" data-card-id="snorkeling">
+                    <h3 class="activity-title">Snorkeling & Equipment Rental</h3>
+                    <p class="activity-description">Explore the marine sanctuary near Marcelo Cove or Children's Island. Gear available at Lucap Wharf.</p>
+                    <div class="fee-info"><span class="price">₱ 50</span><span class="details">(Island fee. Rental ₱ 150-200)</span></div>
+                    <div class="additional-details" id="details-snorkeling"><p>The ₱50 fee is often a sanctuary fee for entry. Snorkel gear rental is typically paid separately (around ₱150-200) from the island fee.</p></div>
+                    <div class="card-actions"><a href="#" class="details-link">Details Link</a><button class="details-button" data-target="details-snorkeling">See Details </button></div>
+                </div>
+
+                <div class="activity-card" data-card-id="viewpoint">
+                    <h3 class="activity-title">Governor's Island Viewpoint</h3>
+                    <p class="activity-description">A short hike up to the main viewpoint for the iconic panoramic photo opportunity of the islands.</p>
+                    <div class="fee-info"><span class="price free-green">FREE</span><span class="details">(Included in boat rental)</span></div>
+                    <div class="additional-details" id="details-viewpoint"><p>Access to the viewpoint is covered by your entrance and boat fees. It is the most popular stop for photos.</p></div>
+                    <div class="card-actions"><a href="#" class="details-link">Details Link</a><button class="details-button" data-target="details-viewpoint">See Details </button></div>
+                </div>
+
+            </div> 
+        </div>
+    </section>
+
+    <section class="review-section content-section" id="review-section" data-index="6">
+        <div class="container">
+            <h2 class="section-title">A Personal Review of the Islands</h2>
+            
+            <div class="review-box">
+                <blockquote>
+                    "The Hundred Islands National Park is a truly magical experience. We opted for the three-island tour (Governor's, Quezon, and Children's), and each had its own charm. The climb up Governor's Island was worth every step for the breathtaking panoramic view of the hundred-plus mushroom islands scattered across the water. Quezon Island was perfect for lunch and swimming. A word of advice: bring plenty of water and wear aqua shoes, as some beaches are rocky. The boat operators are very friendly and knowledgeable about the area's history and best snorkeling spots. This trip is a must for anyone visiting Pangasinan; it's an absolute gem of the Philippines, offering both relaxation and adventure in one unforgettable day trip."
+                </blockquote>
+                <p class="reviewer">— Traveler</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="contact-section content-section" id="contact-section" data-index="7">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-intro">
+                Have questions about fees, accommodations, or activities? Send us a message, and a local tourism representative will get back to you shortly.
+            </p>
+
+            <form action="https://formspree.io/f/mnnevwep" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Your Message/Inquiry</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            
+            <div class="footer-grid">
+                
+                <div class="footer-column logo-column">
+                    <h3 class="footer-title">Hundred Islands NP</h3>
+                    <p>Dedicated to promoting sustainable tourism and preserving the natural beauty of Alaminos, Pangasinan.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-heading">Main Menu</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about-section">About the Park</a></li>
+                        <li><a href="#get-there-section">Travel Guide</a></li>
+                        <li><a href="#activities-section">Activities & Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#contact-section">Submit a Question</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column contact-info">
+                    <h4 class="footer-heading">Contact</h4>
+                    <p>Lucap Wharf, Alaminos City, Pangasinan</p>
+                    <p>Email: alaminoscitytourism@gmail.com</p>
+                    <p>Phone: 0917-828-4001</p>
+                    
+                    <h4 class="footer-heading social-heading">Connect with Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/ImmuneCeLes" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="https://www.instagram.com/lewysy_/" target="_blank" class="social-icon"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                <p>© 2025 Hundred Islands National Park Tourism. All rights reserved.</p>
+                <p class="credits">Created by: Louis Anthony L. De Vera, John Jerrie Escurido, Lance Dela Cuadra, Bryce Zamora, Denver Fabia - Project</p>
+            </div>
+            
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
